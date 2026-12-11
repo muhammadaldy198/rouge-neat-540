@@ -12,5 +12,5 @@ for banned in ("steep", "threads", "roller", "blotter", "crush", "two-stage", "s
 assert "Patch-test" in text
 assert "Neat-accord" in text
 assert "no alcohol yet" in text
-assert "never wear the neat accord" in text
+assert "never wear neat" in text
 print("OK", len(text), "chars")
